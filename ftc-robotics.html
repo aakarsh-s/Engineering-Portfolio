@@ -17,17 +17,35 @@
     />
     <link rel="stylesheet" href="./styles.css?v=20261126-3" />
     <style>
-      /* Keep the final shooting demonstration in its own landscape frame. */
-      .ftc-detail .ftc-build-gallery .ftc-build-media img.ftc-final-demo-gif {
-        width: 100%;
-        max-width: 100%;
-        height: auto;
-        min-height: 0;
-        max-height: none;
+      /* Rotate the sideways portrait recording into its natural landscape orientation. */
+      .ftc-detail .ftc-build-gallery .ftc-final-demo-frame {
+        position: relative;
+        width: min(100%, 960px);
         aspect-ratio: 16 / 9;
-        object-fit: contain;
-        object-position: center;
+        box-sizing: border-box;
+        border: 1px solid #333333;
+        border-radius: 8px;
+        overflow: hidden;
         background: transparent;
+        container-type: inline-size;
+      }
+      .ftc-detail .ftc-build-gallery .ftc-build-media img.ftc-final-demo-gif {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        width: 56.25cqw;
+        height: 100cqw;
+        max-width: none;
+        max-height: none;
+        min-height: 0;
+        aspect-ratio: auto;
+        object-fit: contain;
+        border: 0;
+        border-radius: 0;
+        padding: 0;
+        margin: 0;
+        background: transparent;
+        transform: translate(-50%, -50%) rotate(-90deg);
       }
     </style>
   </head>
@@ -452,12 +470,14 @@
               alt="Final integrated FTC competition robot"
               loading="lazy"
             />
-            <img
-              class="ftc-final-demo-gif"
-              src="./assets/ftc/ftc-final-robot.gif"
-              alt="Final FTC competition robot demonstrating consecutive shooting"
-              loading="lazy"
-            />
+            <div class="ftc-final-demo-frame">
+              <img
+                class="ftc-final-demo-gif"
+                src="./assets/ftc/ftc-final-robot.gif"
+                alt="Final FTC competition robot demonstrating consecutive shooting"
+                loading="lazy"
+              />
+            </div>
           </div>
           <div class="iteration-body">
             <p class="eyebrow">Phase 10 / Final Competition Robot</p>
