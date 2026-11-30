@@ -16,6 +16,20 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="./styles.css?v=20261126-3" />
+    <style>
+      /* Keep the final shooting demonstration in its own landscape frame. */
+      .ftc-detail .ftc-build-gallery .ftc-build-media img.ftc-final-demo-gif {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        min-height: 0;
+        max-height: none;
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+        object-position: center;
+        background: transparent;
+      }
+    </style>
   </head>
 
   <body class="detail-page ftc-detail">
@@ -439,6 +453,7 @@
               loading="lazy"
             />
             <img
+              class="ftc-final-demo-gif"
               src="./assets/ftc/ftc-final-robot.gif"
               alt="Final FTC competition robot demonstrating consecutive shooting"
               loading="lazy"
