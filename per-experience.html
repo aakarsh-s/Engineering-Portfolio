@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Purdue Electric Racing drivetrain CAD, CAM and machining experience by Aakarsh Sangar." />
+  <title>Purdue Electric Racing Experience | Aakarsh Sangar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css?v=20261129-per" />
+  <style>
+    /* Scoped to PER; existing pages are unaffected. */
+    body.per-detail .site-header, body.per-detail .detail-hero,
+    body.per-detail .section, body.per-detail .footer {
+      width: min(1150px, calc(100% - 48px)); margin-left:auto; margin-right:auto;
+    }
+    body.per-detail .per-log { display:grid; grid-template-columns:minmax(0,1fr); gap:0; }
+    body.per-detail .per-log > article.per-phase {
+      display:grid; grid-template-columns:minmax(0,65fr) minmax(0,35fr);
+      align-items:center; gap:36px; padding:32px 0; border:0;
+      border-top:1px solid rgba(0,0,0,.16); background:transparent; overflow:visible;
+    }
+    body.per-detail .per-log > article.per-phase:first-child { border-top:0; padding-top:0; }
+    body.per-detail .per-media { display:grid; grid-template-columns:minmax(0,1fr); gap:16px; min-width:0; }
+    body.per-detail .per-media figure { margin:0; display:flex; flex-direction:column; align-items:center; min-width:0; }
+    body.per-detail .per-media img { display:block; width:auto; max-width:100%; height:auto; min-height:0; max-height:540px; object-fit:contain; padding:0; margin:0; border:1px solid #333; border-radius:8px; background:transparent; }
+    body.per-detail .per-media figcaption { color:#666; font-size:.78rem; line-height:1.5; text-align:center; margin-top:8px; }
+    body.per-detail .per-log .iteration-body { min-width:0; max-width:none; width:100%; padding:0; }
+    body.per-detail .per-log .iteration-body h2 { font-size:clamp(1.2rem,1.8vw,1.6rem); line-height:1.25; margin-bottom:14px; }
+    body.per-detail .per-log .iteration-body p { font-size:.91rem; line-height:1.65; overflow-wrap:anywhere; }
+    body.per-detail .per-log .iteration-body .eyebrow { font-size:.72rem; font-weight:700; letter-spacing:.06em; margin-bottom:12px; }
+    body.per-detail .per-log > article.per-text-only { grid-template-columns:minmax(0,1fr); }
+    body.per-detail .per-text-only .iteration-body { max-width:760px; }
+    @media(max-width:850px) { body.per-detail .per-log > article.per-phase { grid-template-columns:minmax(0,1fr); gap:22px; padding:26px 0; } body.per-detail .per-media img { max-height:420px; } }
+    @media(prefers-reduced-motion:reduce) { body.per-detail .per-media .per-animated { display:none; } body.per-detail .per-media .per-still { display:block; } }
+    @media(prefers-reduced-motion:no-preference) { body.per-detail .per-media .per-still { display:none; } }
+  </style>
+</head>
+<body class="detail-page per-detail">
+  <header class="site-header" aria-label="Primary">
+    <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">AS</span><span>Aakarsh Sangar</span></a>
+    <nav class="nav-links" aria-label="Page sections"><a href="./index.html">Home</a><a href="./projects.html">Projects</a></nav>
+  </header>
+  <main>
+    <section class="detail-hero" aria-labelledby="per-title">
+      <p class="detail-kicker">Formula SAE Electric / Drivetrain</p>
+      <h1 id="per-title">Purdue Electric Racing Experience</h1>
+      <p class="detail-copy">My work on the drivetrain subteam progressed from component CAD and engineering drawings to CAM programming, Haas CNC machining, and the design and manufacturing of a front-left drivetrain plate adapter for the team's electric race car.</p>
+    </section>
+    <section class="section" aria-label="Purdue Electric Racing overview">
+      <div class="case-study-grid">
+        <div class="case-study-stat"><strong>My contribution</strong><span>Siemens NX modeling, engineering drawings, O-ring and fit calculations, Fusion 360 CAM, custom workholding, and CNC machining.</span></div>
+        <div class="case-study-stat"><strong>Constraint</strong><span>Maintain sealing, alignment and functional fits while making a complex adapter accessible to machining across two setups.</span></div>
+        <div class="case-study-stat"><strong>Decision</strong><span>Develop a staged CAM workflow, evaluate workholding and tool access, and use custom soft jaws during physical manufacturing.</span></div>
+        <div class="case-study-stat"><strong>Result</strong><span>Independently produced a dimensioned drawing and machined practice plaque, then contributed to manufacturing drivetrain plate adapters. Final hub and bearing fit validation is pending.</span></div>
+      </div>
+    </section>
+    <section class="section iteration-grid per-log" aria-label="Purdue Electric Racing build log">
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img src="./assets/per/brake-bobbin.png" alt="Brake bobbin CAD model." loading="lazy" />
+            <figcaption>Brake bobbin CAD model.</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 01 / CAD Fundamentals</p>
+          <h2>Brake bobbin geometry</h2>
+          <p>I began my drivetrain work by modeling a brake bobbin in Siemens NX. The part introduced me to the relationship between turned geometry, axial shoulders, bore dimensions, and the interfaces that a component must satisfy within a larger assembly.</p>
+          <p>Rather than treating CAD as a purely visual exercise, I learned to build geometry around dimensions that can be communicated and manufactured.</p>
+        </div>
+      </article>
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img src="./assets/per/brake-bobbin-drawing.png" alt="Dimensioned engineering drawing of the brake bobbin." loading="lazy" />
+            <figcaption>Dimensioned engineering drawing of the brake bobbin.</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 02 / Engineering Drawings</p>
+          <h2>Translating CAD into manufacturing documentation</h2>
+          <p>Using the supplied nominal dimensions, I independently created the brake bobbin’s 2D engineering drawing in Siemens NX and selected the dimensional tolerances. I organized orthographic and isometric views, diameter callouts, axial dimensions, and the engineering title block to communicate the component’s manufacturing requirements.</p>
+          <p>Selecting tolerances independently taught me to distinguish nominal geometry from allowable manufacturing variation and to consider fit, machinability, and inspection when producing a drawing. This exercise developed my dimensional tolerancing skills and provided a foundation for applying GD&amp;T on more complex components.</p>
+        </div>
+      </article>
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img src="./assets/per/plaque-cad.png" alt="PER practice plaque CAD." loading="lazy" />
+            <figcaption>PER practice plaque CAD.</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/per/plaque-cam.png" alt="Plaque workholding and coordinate setup in Fusion 360." loading="lazy" />
+            <figcaption>Plaque workholding and coordinate setup in Fusion 360.</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 03 / Manufacturing Practice</p>
+          <h2>PER plaque CAD and machining planning</h2>
+          <p>I modeled the PER plaque as a manufacturing exercise before progressing to vehicle hardware. The recessed background, raised lettering, and surrounding border required consideration of cutter accessibility, internal corners, and the order of material removal.</p>
+          <p>I brought the model into Autodesk Fusion 360 Manufacture and established the stock, fixture arrangement, and work coordinate system for the machining exercise.</p>
+        </div>
+      </article>
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img class="per-animated" src="./assets/per/plaque-roughing.gif" alt="Plaque: initial stock removal (2× playback)." loading="lazy" />
+            <img class="per-still" src="./assets/per/plaque-roughing-still.png" alt="Plaque: initial stock removal (2× playback)." loading="lazy" />
+            <figcaption>Plaque: initial stock removal (2× playback).</figcaption>
+          </figure>
+          <figure>
+            <img class="per-animated" src="./assets/per/plaque-detail.gif" alt="Plaque: letter and border machining (2× playback)." loading="lazy" />
+            <img class="per-still" src="./assets/per/plaque-detail-still.png" alt="Plaque: letter and border machining (2× playback)." loading="lazy" />
+            <figcaption>Plaque: letter and border machining (2× playback).</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 04 / CAM Fundamentals</p>
+          <h2>Stock removal and toolpath sequencing</h2>
+          <p>I learned to generate and simulate CNC toolpaths for the plaque, progressing from bulk material removal to the finer geometry surrounding the lettering. The simulation helped me understand the relationship between stock, tool motion, and the final geometry.</p>
+          <p>I used the simulated toolpaths to examine how roughing and finishing operations work together before proceeding to physical machining. The animations are accelerated excerpts of the Fusion simulation, not footage of the physical mill.</p>
+        </div>
+      </article>
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img src="./assets/per/plaque-machined.jpg" alt="Physical plaque machined on a Haas VF-4." loading="lazy" />
+            <figcaption>Physical plaque machined on a Haas VF-4.</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 05 / Physical Manufacturing</p>
+          <h2>Haas VF-4 machining of the plaque</h2>
+          <p>I independently completed the physical machining of the plaque on a Haas VF-4 CNC mill, translating the CAD and CAM workflow into a finished component. This exercise gave me hands-on experience with setup, workholding, executing machining operations, and evaluating the resulting geometry.</p>
+          <p>The finished plaque provided a tangible link between the digital toolpath and the manufacturing outcome, preparing me for more complex drivetrain work.</p>
+        </div>
+      </article>
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img src="./assets/per/adapter-cam.png" alt="Adapter geometry and multi-operation Fusion CAM workspace." loading="lazy" />
+            <figcaption>Adapter geometry and multi-operation Fusion CAM workspace.</figcaption>
+          </figure>
+          <figure>
+            <img src="./assets/per/oring-calculation.jpg" alt="Ceetak O-ring calculator showing an intermediate seal geometry and tolerance evaluation" loading="lazy" />
+            <figcaption>Intermediate O-ring groove and tolerance evaluation using the Ceetak calculator.</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 06 / Vehicle Hardware</p>
+          <h2>Front-left drivetrain plate adapter</h2>
+          <p>I progressed from practice components to refining the front-left drivetrain plate adapter in Siemens NX for the redesigned upright assembly. The adapter interfaces with the hub and bearing region and must support concentric motor alignment and reliable sealing.</p>
+          <p>I used the Ceetak O-ring calculator to evaluate a 77 × 3 mm seal, accounting for bore and mating diameters, groove dimensions, dimensional tolerances, and the resulting range of seal compression. I iterated the groove geometry and fit requirements in Siemens NX to balance sealing, assembly clearance, and manufacturability. The calculator photograph shows an intermediate design evaluation, not final released dimensions or measured seal performance.</p>
+        </div>
+      </article>
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img src="./assets/per/adapter-setup-1.png" alt="First modeled adapter setup and probing references." loading="lazy" />
+            <figcaption>First modeled adapter setup and probing references.</figcaption>
+          </figure>
+          <figure>
+            <img class="per-animated" src="./assets/per/adapter-roughing.gif" alt="Adapter: initial circular machining (2× playback)." loading="lazy" />
+            <img class="per-still" src="./assets/per/adapter-roughing-still.png" alt="Adapter: initial circular machining (2× playback)." loading="lazy" />
+            <figcaption>Adapter: initial circular machining (2× playback).</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 07 / First Setup</p>
+          <h2>Workholding, probing, and initial machining</h2>
+          <p>I developed a multi-operation Fusion 360 CAM workflow for the adapter, defining stock, workholding, work coordinate systems, and tool access. The first setup established accessible features while retaining material needed to support subsequent operations.</p>
+          <p>I simulated initial material removal and circular machining operations to evaluate the sequencing before moving to more detailed features. The screenshot shows a modeled setup; it is not a photograph of the final physical workholding.</p>
+        </div>
+      </article>
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img class="per-animated" src="./assets/per/adapter-hole-pattern.gif" alt="Adapter: repeated feature machining (2× playback)." loading="lazy" />
+            <img class="per-still" src="./assets/per/adapter-hole-pattern-still.png" alt="Adapter: repeated feature machining (2× playback)." loading="lazy" />
+            <figcaption>Adapter: repeated feature machining (2× playback).</figcaption>
+          </figure>
+          <figure>
+            <img class="per-animated" src="./assets/per/adapter-finishing.gif" alt="Adapter: detailed internal and perimeter toolpaths (2× playback)." loading="lazy" />
+            <img class="per-still" src="./assets/per/adapter-finishing-still.png" alt="Adapter: detailed internal and perimeter toolpaths (2× playback)." loading="lazy" />
+            <figcaption>Adapter: detailed internal and perimeter toolpaths (2× playback).</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 08 / Detailed Toolpaths</p>
+          <h2>Hole patterns, pockets, and finishing</h2>
+          <p>The adapter required a more complex sequence of drilling, adaptive roughing, boring, and contour operations than the plaque. I worked through the repeated hole pattern, internal pockets, and circular interfaces while considering tool diameter, access, and stock remaining from prior operations.</p>
+          <p>I refined toolpath selections for internal and external geometry and used simulation to inspect material removal and identify areas requiring further attention. The toolpath list and animations document CAM development, not measured as-built dimensions.</p>
+        </div>
+      </article>
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img src="./assets/per/adapter-setup-2.png" alt="Flipped adapter setup and stock representation." loading="lazy" />
+            <figcaption>Flipped adapter setup and stock representation.</figcaption>
+          </figure>
+          <figure>
+            <img class="per-animated" src="./assets/per/adapter-flip.gif" alt="Adapter: second-setup machining excerpt (2× playback)." loading="lazy" />
+            <img class="per-still" src="./assets/per/adapter-flip-still.png" alt="Adapter: second-setup machining excerpt (2× playback)." loading="lazy" />
+            <figcaption>Adapter: second-setup machining excerpt (2× playback).</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 09 / Second Setup</p>
+          <h2>Flipped workpiece and underside machining</h2>
+          <p>To access geometry unavailable in the initial orientation, I planned a second setup with the workpiece flipped. I considered the stock remaining from the preceding setup, a new work coordinate reference, and the need to retain reliable support during underside machining.</p>
+          <p>This introduced a more demanding workholding and registration problem: the second setup must preserve alignment with features established in the first while allowing access to the remaining geometry. The animation is an excerpt of the simulated second setup, rather than proof of collision-free verification of the entire program.</p>
+        </div>
+      </article>
+      <article class="iteration-card per-phase">
+        <div class="per-media">
+          <figure>
+            <img src="./assets/per/finished-plate-adapters.jpg" alt="Three finished machined drivetrain plate adapters with pocketed geometry and circular interfaces" loading="lazy" />
+            <figcaption>Three finished plate adapters manufactured by the drivetrain team.</figcaption>
+          </figure>
+        </div>
+        <div class="iteration-body">
+          <p class="eyebrow">Phase 10 / Manufacturing Integration</p>
+          <h2>From CAM to the physical drivetrain component</h2>
+          <p>I contributed to manufacturing the front-left plate adapter on Haas CNC mills and helped design and machine the custom soft jaws used for workholding. The two-setup process connected fixture design, machining access, and the dimensional requirements of the redesigned upright assembly.</p>
+          <p>The finished adapters demonstrate the translation of complex CAM geometry into physical drivetrain hardware, including the pocketed structure, circular interfaces, and mounting features. The required hub and bearing fits have not yet been physically verified because the mating hub has not been manufactured. Final assembly-fit validation remains pending.</p>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="footer"><span>© <span id="year"></span> Aakarsh Sangar</span><span>Mechanical CAD - CAM - CNC Manufacturing</span></footer>
+  <script src="./script.js"></script>
+</body>
+</html>
